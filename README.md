@@ -14,7 +14,7 @@ This is a task I tackled in my previous role. Due to tool constraints at the tim
 
 While it successfully automated the immediate manual bottleneck, I recognized the architectural limitations of that approach. Spreadsheet-based pipelines lack auditability, scale poorly, and are highly susceptible to silent parsing failures when source data formats inevitably change.
 
-## Engineering Solution
+## Solution
 
 This project is a modern reimplementation of that exact reconciliation workflow. It translates fragile spreadsheet logic into a version-controlled, testable SQL pipeline using dbt and DuckDB.
 
