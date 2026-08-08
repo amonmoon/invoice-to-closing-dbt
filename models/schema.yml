@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: stg_invoices
+    description: "Cleans and casts raw invoice data."
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+
+  - name: int_parsed_invoice_lines
+    description: "Parses billing_details into structured financial components."
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+
+  - name: fct_monthly_closing_file
+    description: "The final reconciled monthly closing file."
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+      - name: account_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Active', 'deactivate', 'terminated']

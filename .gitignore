@@ -1,0 +1,9 @@
+target/
+dbt_packages/
+logs/
+.devcontainer/
+.DS_Store
+dev.duckdb
+*.csv
+venv/
+
